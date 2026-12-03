@@ -179,7 +179,7 @@
         </div>
       <div class="header">
             <h1>IRR Event Logger</h1>
-            <div class="rev">Rev 4.4</div>
+            <div class="rev">Rev 4.5</div>
         </div>
         <div>
             <span class="section-number">1)</span>
@@ -235,14 +235,15 @@
                     <option>No alternative transport available (pax advised to arrange own transport and get refund)</option>
                     <option>Recovery flight arranged</option>
                     <option>Would have caused longer delay</option>
+					<option>-</option>
                 </select>
              <br><br> Spare AC:
 				<select id="spare" class="medium" style="width: 202px;" onchange="toggleSpareBox()">
 					<option>Select</option>
 					<option>Used</option>
 					<option>Not available</option>
+					<option>No issues with original aircraft. Spare aircraft would not have mitigated the disruption or minimized the delay</option>
 					<option>Would cause longer final delay</option>
-					<option>-</option>
 				</select>
 <input id="spareText" class="medium hidden" placeholder="Specify reason"> &nbsp;&nbsp; Wetlease:
 <select id="wetlease" class="medium" style="width: 250px;" onchange="toggleWetleaseBox()">
